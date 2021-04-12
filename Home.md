@@ -145,8 +145,10 @@ If you make changes to the DATA sheet columns (add and/or modify columns), **YOU
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/PartExcelDATA.png]]
 
 #### DESC sheet
-This sheet will contain a description of the variables (i.e. each column in the `DATA` sheet) as well as an explanation of the levels (for categorical variables). \
-Again, this sheet will be automatically filled based on the previous prompt. 
+This sheet contains in each column:
+* The name of the variables corresponding to the column names in the `DATA` sheet in the SAME ORDER)
+* The description of each included variable
+* The specification of the levels for each categorical variables. For e.g. if you have coded gender as F and M, you can here specify that it corresponds respectively to Female and Male. The levels should be specified in the alphabetic order (or natural oder if containing letters and numbers).  
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/PartExcelDESC.png]]
 
