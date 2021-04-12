@@ -85,15 +85,15 @@ It is divided into 4 categories for which the same principles of matching patter
 * **SUBJECTS**: the unique name of the subjects in your files/folders structure (mandatory)
 * **TASKS**: the unique name of the task(s) in your files/folders structure (mandatory to specify at least ONE task)
 * **FILES/RUN**: The unique name of the runs if you have divided your task in multiple recordings, e.g. for each block of trials (optional)
-* **SESSIONS**: The unique name of the within-subject factor session in your files structure, if any (optional) \
+* **SESSIONS**: The unique name of the within-subject factor session in your files structure, if any (optional) 
 
 The concept is for each of the category to specify:
 * The unique identifier 
-* Whether this identifier can be found in files [1], folders [2] or does not exist if not applicable [0] \
+* Whether this identifier can be found in files [1], folders [2] or does not exist if not applicable [0] 
 
-Finally, the last entry of the prompt enables you to either let the script autopopulate an excel file to give detailed task and participant information (see prompts below) [1] which is the recommended method, or use EEGLAB GUIs [2], which will be much slower. \
+Finally, the last entry of the prompt enables you to either let the script autopopulate an excel file to give detailed task and participant information (see prompts below) [1] which is the recommended method, or use EEGLAB GUIs [2], which will be much slower. 
 
-To better illustrate these explanations let's take an example of a raw EEG data structure: \
+To better illustrate these explanations let's take an example of a raw EEG data structure: 
 ```
 📁 [DATA]
  ↳ 📁 [GNG] 
@@ -189,7 +189,7 @@ Please refer to the BIDS plugin official  [wiki page](https://github.com/sccn/bi
 ### BIDS export error
 
 Finally, this error may pop-up on specific computer will trying to export the BIDS metadata. \
-MATLAB cannot delete previous files contained in the `BIDS_EXPORT` folder due to administrator privileges issues. On way to fix this issue is to run MATLAB with administrator privileges or potentially to delete files manually in the `BIDS_EXPORT` folder. \
+MATLAB cannot delete previous files contained in the `BIDS_EXPORT` folder due to administrator privileges issues. On way to fix this issue is to run MATLAB with administrator privileges or potentially to delete files manually in the `BIDS_EXPORT` folder. 
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/ExportBidsError.png]]
 
@@ -202,7 +202,7 @@ In the mean time, this step can be performed outside MATLAB using [BIDS-validato
 
 ## Outputs
 
-Once the BIDS metadata generation is done, your folders structure will look as following (only files with ***** are new):
+Once the BIDS metadata generation is done, your folders structure will look as following (only files ending with an asterisk `*` are new):
 ```
 📁 [Functions]
 📁 [ChanLocs]
