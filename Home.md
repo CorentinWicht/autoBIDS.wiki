@@ -118,7 +118,7 @@ To better illustrate these explanations let's take an example of a raw EEG data 
     ↳ 🧠 Sub2_Ses2_B2.bdf
 ```
 
-This design related to this example is the following: 
+The design related to this example is the following: 
 | DESIGN | MATCHING PATTERN | LOCATION |
 | ------ | ------ | ------ |
 | 2 subjects (Sub1 and Sub2) | Sub* | 1 [files] | 
