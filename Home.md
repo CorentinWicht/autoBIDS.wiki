@@ -6,6 +6,8 @@ When on the [autoBIDS startup page](https://github.com/CorentinWicht/autoBIDS), 
 This is how the folder structure looks like:
 ```
 📁 [Functions]
+ ↳ 📁 [eeglab2021.0]
+ ↳ 📃 natsort.m
 📁 [ChanLocs]
  ↳ ⚙️  biosemi64.locs
  ↳ ⚙️  biosemi128.xyz
@@ -149,7 +151,7 @@ Again, this sheet will be automatically filled based on the previous prompt.
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/PartExcelDESC.png]]
 
 
-**Once you are satisfied with your results, press on the `OK` button. **
+**Once you are satisfied with your results, press the `OK` button.**
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/Wait.png]]
 
