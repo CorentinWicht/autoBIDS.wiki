@@ -239,7 +239,7 @@ Once the BIDS metadata generation is done, your folders structure will look as f
 ```
 
 * The `BIDS_EXPORT` 📁 folder and its subfolders contain all the BIDS metadata. \
-> In the `code` 📁 subfolder you should now manually place your analyses code (!) \
-> In the `stimuli` 📁 subfolder you should now manually place anything related to stimuli (e.g. cognitive tasks, stim. randomization sheets, etc) (!) \
+  * In the `code` 📁 subfolder you should now manually place your analyses code (!) \
+  * In the `stimuli` 📁 subfolder you should now manually place anything related to stimuli (e.g. cognitive tasks, stim. randomization sheets, etc) (!) \
 
 * Finally, the `TEMP` 📁 folder is linked to the `Study.study` 📃 file and represent respectively the study data and information. Since the folder can be very heavy, you can delete it after successfully running the script if you don't need the study for other purposes.
