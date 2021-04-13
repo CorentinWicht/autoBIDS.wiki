@@ -1,7 +1,7 @@
 # autoBIDS
 
 ## Downloading the repository
-When on the [autoBIDS startup page](https://github.com/CorentinWicht/autoBIDS), start by clicking on ⬇️` Code` on the top right of the screen and then `Download ZIP` to download the whole repository.
+When on the [autoBIDS startup page](https://github.com/CorentinWicht/autoBIDS), start by clicking on ⬇️` Code`,  then `Download ZIP` to download the whole repository.
 
 This is how the folder structure looks like:
 ```
@@ -15,7 +15,7 @@ This is how the folder structure looks like:
 📃 LICENSE.md
 📃 README.md
 ```
-Be sure to run MATLAB with **administrator privileges** to avoid errors related to BIDS metadata generation (see example at the end of the page) and then open the `BIDS.m` script to start.
+Be sure to run MATLAB with **administrator privileges** to avoid errors related to BIDS metadata generation (see [BIDS export error](#bids-export-error)) and then open the `BIDS.m` script to start.
 
 
 ## Table of Contents
@@ -44,25 +44,25 @@ Be sure to run MATLAB with **administrator privileges** to avoid errors related 
 
 ## Getting Started
 
-
 ### Loading Raw EEG files
 
-The first window that will pop-up will ask you to provide the most upper directory (i.e. the folder containing all subfolders) containing all your raw EEG files. 
+Firs, provide the most upper directory containing all your raw EEG files (i.e. the folder containing all other subfolders). 
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/LoadRaw.png]]
 
 
 ### Loading marker files (optional)
 
-This second step enables you to load Biosemi specific marker files (.mrk files) containing triggers information.
-This step is optional since they may already be embedded in the raw EEG files and further imported to the EEG.event EEGLAB structure. 
+Secondly, syou can load Biosemi-specific marker files (.mrk files) containing triggers information.
+This step is optional since triggers may already be embedded in each raw EEG file. 
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/LoadMrk.png]]
 
 
 ### Loading channels location file
 
-Here you need to provide the channel location file (already provided in the `ChanLocs` 📁 folder for BioSemi 64 and 128 electrodes caps). 
+Then, provide the channels location file. \
+In the `ChanLocs` 📁 folder you will find channels location file for the BioSemi 64 and 128 electrodes caps. 
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/LoadChanLocs.png]]
 
@@ -70,8 +70,8 @@ Here you need to provide the channel location file (already provided in the `Cha
 ### Preprocessing parameters
 
 In this prompt you need to specify:
-* How many electrodes were used for the recordings (all provided raw EEG files need to have been recorded with the same number of electrodes!).
-* The number corresponding to the reference electrode (this will depend on the channels location file provided in the preceding step).
+* How many electrodes were used for the recordings (all EEG files must have been recorded with the same number of electrodes!).
+* The number corresponding to the reference electrode (based on channels location file).
 * The name you would like to give to the study that will be stored in the MATLAB's current folder.
 * If you would like to add a delay to all triggers timings loaded from the .mrk files (optional). 
 
@@ -133,8 +133,8 @@ Hence, based on the example below, the prompt should have been filled accordingl
 
 ### Participant information excel file
 
-Based on your reply to the last entry of the previous prompt, you may see an excel file pop-up. \
-This relate to the participant information that will be exported as part of the BIDS metadata. \
+Based on your reply to the last entry of the [BIDS design parameters](#bids-design-parameters) prompt, you may see an excel file pop-up. \
+This relates to the participant information that will be exported as part of the BIDS metadata. \
 You have the possibility to adjust the automatically filled information (based on previous prompt) and even add or rename columns. \
 Importantly, there will be 2 sheets in the excel file:
 
@@ -160,19 +160,18 @@ This sheet contains in each column:
 
 ### Loading existing EEGLAB study
 
-Now we are switching to the creating of the EEGLAB study (_for more information see [the EEGLAB wiki](https://eeglab.org/tutorials/10_Group_analysis/study_creation.html)_) \
-Here you just need to specify whether you would like to load an existing study or create a new one. 
+Specify whether you would like to load an existing study or create a new one (_for more information on EEGLAB STUDY see [the EEGLAB wiki](https://eeglab.org/tutorials/10_Group_analysis/study_creation.html)_). 
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/LoadStudy.png]]
 
 
 ### EEGLAB GUIs
 
-This part relates to the EEGLAB built-in GUIs for BIDS generation for which detailed information are provided in the BIDS plugin official [wiki page](https://github.com/sccn/bids-matlab-tools/wiki). 
+This part relates to the EEGLAB BIDS plugin GUIs for which detailed information can be found here: [wiki page](https://github.com/sccn/bids-matlab-tools/wiki). 
 
 #### Task information
 
-This first GUI will be autopopulated with BioSemi specific information used in the LNS laboratory, feel free to adjust them. 
+This first GUI will be autopopulated with BioSemi 64-electrodes cap information used in our laboratory. 
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/TaskInfo.png]]
 
@@ -185,28 +184,32 @@ Optional: this second GUI will only pop-up if you decided to go with the EEGLAB 
 #### Event information
 
 This last GUI will always pop-up to help you specify information related to the EEG events. \
-Please refer to the BIDS plugin official  [wiki page](https://github.com/sccn/bids-matlab-tools/wiki) for additional information. 
+FOr additional informaion, please refer to the BIDS plugin official [wiki page](https://github.com/sccn/bids-matlab-tools/wiki). 
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/EventInfo.png]]
 
 
 ### BIDS export error
 
-Finally, this error may pop-up on specific computer will trying to export the BIDS metadata. \
-MATLAB cannot delete previous files contained in the `BIDS_EXPORT` folder due to administrator privileges issues. On way to fix this issue is to run MATLAB with administrator privileges or potentially to delete files manually in the `BIDS_EXPORT` folder. 
+Finally, this error may pop-up sometimes will trying to export the BIDS metadata. \
+Here, MATLAB cannot delete previous files contained in the `BIDS_EXPORT` folder due to administrator privileges issues. \
+To fix this issue you need to:
+* Run MATLAB with administrator privileges or
+* Manually delete all files/subfolders contained in the `BIDS_EXPORT` folder. 
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/ExportBidsError.png]]
 
 
 ### BIDS export validation
 
-👷 _Under construction since the output is currently very messy in MATLAB. An [issue](https://github.com/bids-standard/bids-validator/issues/1262) has recently been opened._ \
+👷 _Under construction since the output is currently very messy in MATLAB._ \
+_I recently opened an [issue](https://github.com/bids-standard/bids-validator/issues/1262)._ \
 In the mean time, this step can be performed outside MATLAB using [BIDS-validator online validation system](https://bids-standard.github.io/bids-validator/).
 
 
 ## Outputs
 
-Once the BIDS metadata generation is done, your folders structure will look as following (only files ending with an asterisk `*` are new):
+Once the BIDS metadata generation is done, your folders structure will look as following (**only files ending with an asterisk `*` are new**):
 ```
 📁 [Functions]
 📁 [ChanLocs]
@@ -235,8 +238,8 @@ Once the BIDS metadata generation is done, your folders structure will look as f
 📃 ParticipantInfo_BIDS.xlsx*
 ```
 
-The `BIDS_EXPORT` 📁 folder and its subfolders contain all the BIDS metadata. \
-In the `code` 📁 subfolder you should now manually place your analyses code. \
-In the `stimuli` 📁 subfolder you should now manually place anything related to stimuli (e.g. cognitive tasks, stimuli randomization sheets, etc). \
+* The `BIDS_EXPORT` 📁 folder and its subfolders contain all the BIDS metadata. \
+> In the `code` 📁 subfolder you should now manually place your analyses code (!) \
+> In the `stimuli` 📁 subfolder you should now manually place anything related to stimuli (e.g. cognitive tasks, stim. randomization sheets, etc) (!) \
 
-Finally, the `TEMP` 📁 folder is linked to the `Study.study` 📃 file and contains respectively the study data and information. Since the folder can be very heavy, it can be deleted after successfully running the script if you don't want to keep the study for another purpose (e.g. statistical analyses in EEGLAB).
+* Finally, the `TEMP` 📁 folder is linked to the `Study.study` 📃 file and represent respectively the study data and information. Since the folder can be very heavy, you can delete it after successfully running the script if you don't need the study for other purposes.
