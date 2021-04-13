@@ -131,29 +131,26 @@ Hence, based on the example below, the prompt should be filled accordingly:
 ***
 ### Participant information excel file
 
-Based on your reply to the last entry of the [BIDS design parameters](#bids-design-parameters) prompt, you may see an excel file pop-up. \
-This relates to the participant information that will be exported as part of the BIDS metadata. \
-You have the possibility to adjust the automatically filled information (based on previous prompt) and even add or rename columns. \
-Importantly, there will be 2 sheets in the excel file:
+Based on your reply to the last entry of the [BIDS design parameters](#bids-design-parameters) prompt, you may see two tables pop-up: \
 
-#### DATA sheet
-This sheet contains information specific to each provided file such as Task, session, headcircumference, etc. 
-If you make changes to the DATA sheet columns (add and/or modify columns), **YOU NEED TO REPORT THESE CHANGES IN THE DESC SHEET BELOW !** 
+#### DATA table
+This sheet contains file-specific information that will be exported as part of the BIDS metadata (e.g. Task, session, headcircumference, etc). \
+You can add as many columns as desired, but **AVOID MODIFYING THE EXISTING COLUMN NAMES (i.e. first line of the table)**.
 
-[[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/PartExcelDATA.png]]
+[[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/PartDATA.png]]
 
-#### DESC sheet
-This sheet contains in each column:
-* The name of the variables corresponding to the column names in the `DATA` sheet (SAME ORDER)
-* The description of each included variable
-* The specification of the levels for each categorical variables. For e.g. if you have coded gender as F and M, you can here specify that it corresponds respectively to Female and Male. The levels should be specified in the alphabetic order (or natural oder if containing letters and numbers).  
+**Once you are satisfied with your results, close the table (press on the X).**
 
-[[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/PartExcelDESC.png]]
+#### DESC table
+This sheet contains:
+* The name of the the variables included in the previous table
+* A short description of each variable
+* The specification of the levels for each categorical variables. For e.g. if you have coded gender as _F_ and _M_, you can here rename them as _Female_ and _Male_.
 
+[[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/PartDESC.png]]
 
-**Once you are satisfied with your results, press the `OK` button.**
+**Once you are satisfied with your results, close the table (press on the X).**
 
-[[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/Wait.png]]
 
 ***
 ### Loading existing EEGLAB study
