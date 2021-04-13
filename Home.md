@@ -129,13 +129,13 @@ Hence, based on the example below, the prompt should be filled accordingly:
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/BIDSDesignParam.png]]
 
 ***
-### Participant information excel file
+### Participant information and variables description
 
 Based on your reply to the last entry of the [BIDS design parameters](#bids-design-parameters) prompt, you may see two tables pop-up: \
 
 #### DATA table
 This sheet contains file-specific information that will be exported as part of the BIDS metadata (e.g. Task, session, headcircumference, etc). \
-You can add as many columns as desired, but **AVOID MODIFYING THE EXISTING COLUMN NAMES (i.e. first line of the table)**.
+You can add as many columns as desired, but **AVOID MODIFYING THE EXISTING VARIABLES NAME (i.e. first line of the table)**.
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/PartDATA.png]]
 
@@ -145,7 +145,7 @@ You can add as many columns as desired, but **AVOID MODIFYING THE EXISTING COLUM
 This sheet contains:
 * The name of the the variables included in the previous table
 * A short description of each variable
-* The specification of the levels for each categorical variables. For e.g. if you have coded gender as _F_ and _M_, you can here rename them as _Female_ and _Male_.
+* The specification of the levels for each categorical variables. For e.g. if you have 2 sessions (_1_ &_2_), you can here rename them as _Pre_ and _Post_.
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/PartDESC.png]]
 
