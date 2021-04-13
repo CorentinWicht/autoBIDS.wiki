@@ -82,20 +82,19 @@ In this prompt you need to specify:
 
 **This is the most crucial and case-sensitive part of the script.**
 
-This prompt will enable to automatically create the EEGLAB study and autopopulate some of the BIDS information based on the provided raw EEG files names. \
+This prompt will enable to automatically create the EEGLAB study and autopopulate some of the BIDS information. \
+
 It is divided into 4 categories for which the same principles of matching patterns apply:
-* **SUBJECTS**: the unique name of the subjects in your files/folders structure (mandatory)
-* **TASKS**: the unique name of the task(s) in your files/folders structure (mandatory to specify at least ONE task)
-* **FILES/RUN**: The unique name of the runs if you have divided your task in multiple recordings, e.g. for each block of trials (optional)
-* **SESSIONS**: The unique name of the within-subject factor session in your files structure, if any (optional) 
+* **SUBJECTS**: the unique name of the subjects index in your files/folders structure 
+* **TASKS**: the unique name of the task(s) in your files/folders structure (! mandatory to specify at least ONE task !)
+* **FILES/RUN**: The unique name of the runs if you have divided your task in multiple recordings, e.g. for each block of trials 
+* **SESSIONS**: The unique name of the sessions between which the EEG cap has been removed
 
 The concept is for each of the category to specify:
 * The unique identifier 
-* Whether this identifier can be found in files [1], folders [2] or does not exist if not applicable [0] 
+* Whether this identifier is found in files [1] or folders [2] 
 
-Finally, the last entry of the prompt enables you to either let the script autopopulate an excel file to give detailed task and participant information (see prompts below) [1] which is the recommended method, or use EEGLAB GUIs [2], which will be much slower. 
-
-To better illustrate these explanations let's take an example of a raw EEG data structure: 
+Let's take an example of a raw EEG data structure: 
 ```
 📁 [DATA]
  ↳ 📁 [GNG] 
@@ -118,7 +117,7 @@ To better illustrate these explanations let's take an example of a raw EEG data 
     ↳ 🧠 Sub2_Ses2_B2.bdf
 ```
 
-The design related to this example is the following: 
+The design would be: 
 | DESIGN | MATCHING PATTERN | LOCATION |
 | ------ | ------ | ------ |
 | 2 subjects (Sub1 and Sub2) | Sub* | 1 [files] | 
@@ -126,7 +125,7 @@ The design related to this example is the following:
 | 2 runs (B1 and B2) | B* | 1 [files] | 
 | 2 sessions (Ses1 and Ses2) | Ses* | 1 [files] | 
 
-Hence, based on the example below, the prompt should have been filled accordingly: 
+Hence, based on the example below, the prompt should be filled accordingly: 
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/BIDSDesignParam.png]]
 
