@@ -17,7 +17,7 @@ This is how the folder structure looks like:
 ```
 Be sure to run MATLAB with **administrator privileges** to avoid errors related to BIDS metadata generation (see [BIDS export error](#bids-export-error)) and then open the `BIDS.m` script to start.
 
-
+***
 ## Table of Contents
 
 - [autoBIDS](#autobids)
@@ -41,16 +41,15 @@ Be sure to run MATLAB with **administrator privileges** to avoid errors related 
     + [BIDS export validation](#bids-export-validation)
   * [Outputs](#outputs)
 
-
+***
 ## Getting Started
-
 ### Loading Raw EEG files
 
 Firs, provide the most upper directory containing all your raw EEG files (i.e. the folder containing all other subfolders). 
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/LoadRaw.png]]
 
-
+***
 ### Loading marker files (optional)
 
 Secondly, syou can load Biosemi-specific marker files (.mrk files) containing triggers information.
@@ -58,7 +57,7 @@ This step is optional since triggers may already be embedded in each raw EEG fil
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/LoadMrk.png]]
 
-
+***
 ### Loading channels location file
 
 Then, provide the channels location file. \
@@ -66,7 +65,7 @@ In the `ChanLocs` 📁 folder you will find channels location file for the BioSe
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/LoadChanLocs.png]]
 
-
+***
 ### Preprocessing parameters
 
 In this prompt you need to specify:
@@ -77,7 +76,7 @@ In this prompt you need to specify:
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/PreProcParam.png]]
 
-
+***
 ### BIDS design parameters
 
 **This is the most crucial and case-sensitive part of the script.**
@@ -129,7 +128,7 @@ Hence, based on the example below, the prompt should be filled accordingly:
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/BIDSDesignParam.png]]
 
-
+***
 ### Participant information excel file
 
 Based on your reply to the last entry of the [BIDS design parameters](#bids-design-parameters) prompt, you may see an excel file pop-up. \
@@ -156,14 +155,14 @@ This sheet contains in each column:
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/Wait.png]]
 
-
+***
 ### Loading existing EEGLAB study
 
 Specify whether you would like to load an existing study or create a new one (_for more information on EEGLAB STUDY see [the EEGLAB wiki](https://eeglab.org/tutorials/10_Group_analysis/study_creation.html)_). 
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/LoadStudy.png]]
 
-
+***
 ### EEGLAB GUIs
 
 This part relates to the EEGLAB BIDS plugin GUIs for which detailed information can be found here: [wiki page](https://github.com/sccn/bids-matlab-tools/wiki). 
@@ -187,7 +186,7 @@ FOr additional informaion, please refer to the BIDS plugin official [wiki page](
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/EventInfo.png]]
 
-
+***
 ### BIDS export error
 
 Finally, this error may pop-up sometimes will trying to export the BIDS metadata. \
@@ -198,14 +197,14 @@ To fix this issue you need to:
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/ExportBidsError.png]]
 
-
+***
 ### BIDS export validation
 
 👷 _Under construction since the output is currently very messy in MATLAB._ \
 _I recently opened an [issue](https://github.com/bids-standard/bids-validator/issues/1262)._ \
 In the mean time, this step can be performed outside MATLAB using [BIDS-validator online validation system](https://bids-standard.github.io/bids-validator/).
 
-
+***
 ## Outputs
 
 Once the BIDS metadata generation is done, your folders structure will look as following (**only files ending with an asterisk `*` are new**):
