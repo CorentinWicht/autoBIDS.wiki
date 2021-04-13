@@ -145,7 +145,7 @@ You can add as many columns as desired, but **AVOID MODIFYING THE EXISTING VARIA
 This sheet contains:
 * The name of the the variables included in the previous table
 * A short description of each variable
-* The specification of the levels for each categorical variables. For e.g. if you have 2 sessions (_1_ &_2_), you can here rename them as _Pre_ and _Post_.
+* The specification of the levels for each categorical variables. For e.g. if you have 2 sessions (_1_ & _2_), you can here rename them as _Pre_ and _Post_.
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/PartDESC.png]]
 
