@@ -179,7 +179,7 @@ Optional: this second GUI will only pop-up if you decided to go with the EEGLAB 
 #### Event information
 
 This last GUI will always pop-up to help you specify information related to the EEG events. \
-FOr additional informaion, please refer to the BIDS plugin official [wiki page](https://github.com/sccn/bids-matlab-tools/wiki). 
+For additional information, please refer to the BIDS plugin official [wiki page](https://github.com/sccn/bids-matlab-tools/wiki). 
 
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/EventInfo.png]]
 
