@@ -29,7 +29,9 @@ Be sure to run MATLAB with **administrator privileges** to avoid errors related 
     + [Loading channels location file](#loading-channels-location-file)
     + [Preprocessing parameters](#preprocessing-parameters)
     + [BIDS design parameters](#bids-design-parameters)
-    + [Participant information excel file](#participant-information-excel-file)
+      - [Excel DATA sheet](#excel-data-sheet)
+      - [Excel DESC sheet](#excel-desc-sheet)
+    + [Participant information and variables description](#participant-information-and-variables-description)
       - [DATA sheet](#data-sheet)
       - [DESC sheet](#desc-sheet)
     + [Loading existing EEGLAB study](#loading-existing-eeglab-study)
@@ -139,10 +141,10 @@ The Excel file should be structured the same way as the tables below (when selec
 
 Here is an exemple of file formatting (the two sheets DATA and DESC are mandatory!):
 
-#### DATA sheet
+#### Excel DATA sheet
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/LoadExcelDATA.png]]
 
-#### DESC sheet
+#### Excel DESC sheet
 [[https://github.com/CorentinWicht/autoBIDS/blob/main/Screenshots/LoadExcelDESC.png]]
 
 ***
